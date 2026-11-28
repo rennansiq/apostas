@@ -1,0 +1,11 @@
+# Somente código, documentação e esquema demonstrativo entram no repositório.
+*
+!*/
+!*.py
+!*.md
+!.gitignore
+!/app/index.html
+!/app/chart.umd.js
+!/demo/esquema.sql
+!/requirements.txt
+/docs/historico/
